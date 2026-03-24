@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Game Portfólio</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: radial-gradient(circle, #1a2a3a, #0d1117);
+  color: white;
+  text-align: center;
+}
+
+/* título */
+h1 {
+  margin-top: 60px;
+  font-size: 2.5em;
+  animation: fadeIn 1s ease-in-out;
+}
+
+p {
+  opacity: 0.8;
+}
+
+/* botões */
+button {
+  display: block;
+  margin: 20px auto;
+  padding: 15px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  color: white;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px #00c6ff;
+}
+
+/* área de resultado */
+#resultado {
+  margin-top: 40px;
+  font-size: 22px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* animação */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+
+</head>
+<body>
+
+<h1>👨‍💻 nebulosa</h1>
+<p>Desenvolvedora Web | Criando experiências modernas</p>
+
+<button onclick="mostrarMenu()">Me conhecer</button>
+
+
+<div id="menu" style="display:none;">
+  <button onclick="opcao1()">❤️ Conheça meu namorado</button>
+  <button onclick="opcao2()">⭐ Minhas qualidades</button>
+  <button onclick="opcao3()">⚠️ Segredo</button>
+</div>
+
+<div id="resultado"></div>
+
+<script>
+function mostrarMenu() {
+  document.getElementById("menu").style.display = "block";
+}
+
+function opcao1() {
+  document.getElementById("resultado").innerHTML = `
+    <h2>Conheça meu namorado</h2>
+    <img src="https://media.tenor.com/aaJh1Cjv4Y0AAAAM/macaco-dan%C3%A7ando.gif" width="250">
+  `;
+}
+
+function opcao2() {
+  document.getElementById("resultado").innerHTML = `
+    <h2>⭐ Minhas qualidades</h2>
+    <p>✔ linda</p>
+    <p>✔ Focada</p>
+    <p>✔ criativa</p>
+    <p>✔ hacker em desenvolvimento</p>
+  `;
+}
+
+function opcao3() {
+  document.body.innerHTML = `
+    <div style="
+      background: black;
+      color: red;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      font-family: monospace;
+    ">
+      <h1 style="font-size: 40px;"> SISTEMA COMPROMETIDO</h1>
+      <p style="font-size: 20px;">era malware...</p>
+      <p style="font-size: 50px;">⚠️</p>
+    </div>
+  `;
+}
+</script>
+
+</body>
+</html>
